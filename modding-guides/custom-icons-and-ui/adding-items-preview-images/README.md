@@ -16,12 +16,12 @@ Technically, it is a subsection of the [ArchiveXL item additions guide](../../it
 Unless specified otherwise, links provide additional information and are not necessary reading.
 {% endhint %}
 
-**Difficulty Level**:&#x20;
+**Difficulty Level**:
 
 While the process is easy, it also is, unfortunately, quite tedious!
 
-* You know how to read&#x20;
-* You can either edit images or make use of [the corresponding guide](../../textures-and-luts/images-importing-editing-exporting.md).&#x20;
+* You know how to read
+* You can either edit images or make use of [the corresponding guide](../../textures-and-luts/images-importing-editing-exporting.md).
 
 ### Wait, this is not what I want!
 
@@ -34,9 +34,9 @@ You need at Wolvenkit >= 8.16.2 for this (download [stable](https://github.com/W
 
 ## Raw icon images
 
-We will use [Wolvenkit's inkatlas generator](https://wiki.redmodding.org/wolvenkit/wolvenkit-app/editor/generators/inkatlas-generator) to create the entire .inkatlas.&#x20;
+We will use [Wolvenkit's inkatlas generator](https://wiki.redmodding.org/wolvenkit/wolvenkit-app/editor/generators/inkatlas-generator) to create the entire .inkatlas.
 
-For that, you need a folder with .png files for each item that you want to import.&#x20;
+For that, you need a folder with .png files for each item that you want to import.
 
 {% hint style="info" %}
 You need to know the correct dimensions for your images. Wolvenkit's inkatlas generator provides a few presets, but if your icons are cropped incorrectly in-game, do check a vanilla .inkatlas.
@@ -96,10 +96,10 @@ If you have sub-versions (e.g. white shoes with black/red/white/green shoelaces)
 
 1. Open [ACM](https://www.nexusmods.com/cyberpunk2077/mods/10795) and find your item's components
 2. For each appearance in your mesh, set the ACM components and click "load appearance"
-3. Take a screnshot of each \
+3. Take a screnshot of each\
    E.g., you already took a photo of `black`, now it's time to do `white`, `red`, `green`, etc.
 4. Move all those screenshots to the same folder as the file from the previous step.
-5. Re-name the files to correspond with the icon names (e.g. `my_chest_item_white.png`  etc)
+5. Re-name the files to correspond with the icon names (e.g. `my_chest_item_white.png` etc)
 6. Optional: Close the game
 
 #### Processing the photos
@@ -117,13 +117,13 @@ If you have sub-versions (e.g. white shoes with black/red/white/green shoelaces)
    1. select the group (folder) by clicking on it
    2. create a **layer mask** by clicking on the icon that looks like the Japanese flag
 9. The background will now be transparent.
-10. Use the **Crop Tool** (Keyboard shortcut: `C`) to crop a selection with your icon in the center. \
+10. Use the **Crop Tool** (Keyboard shortcut: `C`) to crop a selection with your icon in the center.\
     _&#x59;ou can hold shift while dragging to enforce a square — do not do this for weapons._
 11. Select the layers, right-click, and select "Quick Export as PNG"
 
 <figure><img src="../../../.gitbook/assets/preview_icons_export_as.png" alt=""><figcaption></figcaption></figure>
 
-12. You should now have a bunch of transparent pngs.&#x20;
+12. You should now have a bunch of transparent pngs.
 
 {% hint style="success" %}
 If this worked for you, skip ahead to [#generating-the-inkatlas](./#generating-the-inkatlas "mention"). If not, check out [#yellingintothevoids-workflow](./#yellingintothevoids-workflow "mention") below.
@@ -328,8 +328,6 @@ Items.my_custom_shirt_$(base_color):
 {% endtab %}
 
 {% tab title="Static item" %}
-
-
 ```yaml
 Items.my_custom_shirt_red_white:
   # other properties omitted for clarity
@@ -340,7 +338,7 @@ Items.my_custom_shirt_red_white:
 {% endtab %}
 {% endtabs %}
 
-For an explanation of what this even does, refer to the [ArchiveXL guide](../../animations/animations/archivexl-adding-photo-mode-poses/). This guide will only explain how to connect the preview icon:
+For an explanation of what this even does, refer to the [ArchiveXL guide](../../animations/animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/). This guide will only explain how to connect the preview icon:
 
 * `atlasResourcePath`: relative path to your .inkatlas file
 * `atlasPartName`: slot name in your .inkatlas file (corresponding to the name of the `.png`)

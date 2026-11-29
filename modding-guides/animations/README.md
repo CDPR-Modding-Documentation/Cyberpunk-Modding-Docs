@@ -6,15 +6,15 @@ description: Knowledge about animations in Cyberpunk, first and third person
 
 ## Summary
 
-This page contains t**heoretical knowledge** about animations and poses (static animations) in Cyberpunk 2077. &#x20;
+This page contains t**heoretical knowledge** about animations and poses (static animations) in Cyberpunk 2077.
 
 If you want to look up what is where, please refer to the [Cheat Sheet](../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-rigs-and-animations.md).
 
 ## What is an animation?
 
-An animation is a collection of **static poses** played as a sequence.&#x20;
+An animation is a collection of **static poses** played as a sequence.
 
-If you want to **make** poses (replacer, [photo mode](animations/archivexl-adding-photo-mode-poses/) or [AMM](animations/amm-collab-anims-poses.md)) instead, see  the next page: Creating Animations - Poses for V & NPCs.
+If you want to **make** poses (replacer, [photo mode](animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/) or [AMM](animations/amm-collab-anims-poses.md)) instead, see the next page: Creating Animations - Poses for V & NPCs.
 
 ## What is a rig?
 
@@ -40,13 +40,13 @@ Reaction animations such as knockdowns, impacts, deaths, etc. can also be found 
 
 ### Death .anims
 
-Which animation set a character uses, as well as associated animation graphs and rigs, are defined by `entAnimationSetupExtensionComponent`(s) and `entAnimatedComponent`(s)  in the root entity (.ent file):
+Which animation set a character uses, as well as associated animation graphs and rigs, are defined by `entAnimationSetupExtensionComponent`(s) and `entAnimatedComponent`(s) in the root entity (.ent file):
 
 <figure><img src="../../.gitbook/assets/animations_root_entity_ent_animation_setup_extension_component.png" alt=""><figcaption></figcaption></figure>
 
 ### Face
 
-You can find facial animation sets with the following Wolvenkit search query:&#x20;
+You can find facial animation sets with the following Wolvenkit search query:
 
 ```
 base\animations\facial > .anims

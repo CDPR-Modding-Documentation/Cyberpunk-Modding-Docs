@@ -2,16 +2,18 @@
 description: Make your own pose, then import it into photo mode
 ---
 
-# Poses/Animations: make your own
+# ARCHIVED: Poses/Animations: make your own
 
 ## Summary <a href="#summary" id="summary"></a>
 
 **Published:** September 2023 by [mana vortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")\
 **Last Documented Update: June** 19 2024 by LadyLea
 
+<figure><img src="../../../../../../.gitbook/assets/warning_outdated_info.png" alt=""><figcaption></figcaption></figure>
+
 This guide will teach you how to **create a custom pose** in Blender and import it into the game via **Wolvenkit**.
 
-Since this guide is about creating and imported custom poses, we will make a **photo mode replacer**. To convert it to a standalone pose pack, follow the guide for either [Photo Mode](../archivexl-adding-photo-mode-poses/) or [Appearance Menu Mod](../amm-collab-anims-poses.md).
+Since this guide is about creating and imported custom poses, we will make a **photo mode replacer**. To convert it to a standalone pose pack, follow the guide for either [Photo Mode](../archivexl-adding-photo-mode-poses/) or [Appearance Menu Mod](../../../amm-collab-anims-poses.md).
 
 {% hint style="warning" %}
 If you have never done this before, don't do both at once. Or... do whatever, but it might result in unnecessary frustration.
@@ -19,8 +21,8 @@ If you have never done this before, don't do both at once. Or... do whatever, bu
 
 ### **Wait, this is not what I want!**
 
-* For an overview of all poses in photo mode, check [cheat-sheet-photo-mode.md](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-photo-mode.md "mention")
-* For more general knowledge, check the [..](../../ "mention")section.
+* For an overview of all poses in photo mode, check [cheat-sheet-photo-mode.md](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-photo-mode.md "mention")
+* For more general knowledge, check the [..](../../../../ "mention")section.
 
 {% hint style="danger" %}
 We all stand on the shoulders of giants: this process has first been documented\
@@ -37,7 +39,7 @@ This guide will include the minimum amount of fluff and will **link** background
 
 For that reason, _**you shouldn't skip or skim**_ unless the section tells you that it's optional.
 
-<figure><img src="../../../../.gitbook/assets/slow_down_kitten.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/slow_down_kitten.jpg" alt=""><figcaption></figcaption></figure>
 
 Any links in the text will either
 
@@ -50,7 +52,7 @@ Follow them if you want to learn more, or if you are unclear on how to complete 
 
 You will need the following software (install at least this version or higher):
 
-{% include "../../../../.gitbook/includes/wkit-blender-plugin-current-version.md" %}
+{% include "../../../../../../.gitbook/includes/wkit-blender-plugin-current-version.md" %}
 
 ## Step 0: Preparations
 
@@ -68,7 +70,7 @@ To import your pose into Cyberpunk, you need a Wolvenkit project.
 | female      | base\animations\ui\photomode\photomode\_\_female\_\_idle.anims |
 | male        | base\animations\ui\photomode\photomode\_\_male\_\_idle.anims   |
 
-<figure><img src="../../../../.gitbook/assets/add anims file to project.png" alt=""><figcaption><p>This is what adding your .anims to your project may look like</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/add anims file to project.png" alt=""><figcaption><p>This is what adding your .anims to your project may look like</p></figcaption></figure>
 
 3. Export the file(s) to GLB via [Export Tool](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/usage/import-export#ui-location-tools). Default settings are fine.\
    \
@@ -98,11 +100,11 @@ If the written instructions aren't clear enough for you, check the screenshots b
 1. Open up the file. regardelss of the file, you will thee a few items on the field on the right: the ones that we are interested on is Armature, and Floor. Floor stands for the floor in game. Armature is the actual puppet we will need to pose by acting on its joints.
 2. Select the armature by clicking on one of the bones in the viewport (the red circle on the screenshot below). They will be highlighted if you did it right.
 
-<figure><img src="../../../../.gitbook/assets/animations_tutorial_blender_viewport.png" alt=""><figcaption><p>Your viewport directly after opening the file.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_tutorial_blender_viewport.png" alt=""><figcaption><p>Your viewport directly after opening the file.</p></figcaption></figure>
 
 3. Switch the viewport to `Pose Mode` in the dropdown menu at the topleft of the viewport, immediately below the "File" and "Edit" menus. This will turn the armature red.
 
-<figure><img src="../../../../.gitbook/assets/pose mode.png" alt=""><figcaption><p>"Pose Mode" dropdown looks like this</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/pose mode.png" alt=""><figcaption><p>"Pose Mode" dropdown looks like this</p></figcaption></figure>
 
 3. Now, you need to **create your pose**. If it is your first time, before you do that, **check the box below**:
 
@@ -131,7 +133,7 @@ If the written instructions aren't clear enough for you, check the screenshots b
       * selecting the `Rotate` tool from the toolbar on the left, then clicking and dragging along the coloured axes
    3. When you're done with this bone, position the next one.
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_rotate_bone.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_rotate_bone.png" alt=""><figcaption></figcaption></figure>
 
 6. Now, [draw the rest of the owl](https://knowyourmeme.com/memes/how-to-draw-an-owl), then proceed to the next section.
 
@@ -142,7 +144,7 @@ You now need to create an animation that Wolvenkit can add into the existing fil
 1. In the panel at the bottom, click on `<No Action>` to select it.
 2. In the Armature -> Animation Data panel, click on the **New** button.
 
-<figure><img src="../../../../.gitbook/assets/armature to animation data.png" alt="" width="222"><figcaption><p>Armature -> Animation Data panel looks like this</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/armature to animation data.png" alt="" width="222"><figcaption><p>Armature -> Animation Data panel looks like this</p></figcaption></figure>
 
 3. Now, we need to add keyframes, one for the **fallback position** and one for the **pose**.
    1. Make sure that the keyframe selected in the animation timeline is 0 (see "Animation Timeline" screenshot below)
@@ -153,11 +155,11 @@ You now need to create an animation that Wolvenkit can add into the existing fil
    6. Repeat the steps 3 and 4
    7. After you have done that, click on the `Push Down Action` button
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_keyframe_1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_keyframe_1.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_keyframes_2.png" alt=""><figcaption><p>Animation timeline</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_keyframes_2.png" alt=""><figcaption><p>Animation timeline</p></figcaption></figure>
 
-4. Now, **rename** both your NLA strip **and** your animation to **`idle_stand_01`**. This will overwrite the "Tabula Rasa" animation. (Find a list of animations and their associated names [here](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-photo-mode.md#idle).)\
+4. Now, **rename** both your NLA strip **and** your animation to **`idle_stand_01`**. This will overwrite the "Tabula Rasa" animation. (Find a list of animations and their associated names [here](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-photo-mode.md#idle).)\
    \
    If you aren't planning on replacing the in-game idle poses (i,e., Tabula Rasa), _it is still required that your NLA strip and your animation have the same name._
 
@@ -169,9 +171,9 @@ This step is **crucial**. If you don't do this, then Wolvenkit won't import your
 The names **must** be the same, and they **must** match the name in your .anim file.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_name_anims.png" alt=""><figcaption><p>Before</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_name_anims.png" alt=""><figcaption><p>Before</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_name_anims_2.png" alt=""><figcaption><p>After</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_name_anims_2.png" alt=""><figcaption><p>After</p></figcaption></figure>
 
 5. Go back and read the warning box under step 4.
 6. Double-check the names. (Yes, this is **that** important)
@@ -181,7 +183,7 @@ The names **must** be the same, and they **must** match the name in your .anim f
 
 ### **Exporting**
 
-Use the Wolvenkit Blender Plugin to [export your animation](../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#exporting-from-blender-1) as a .glb file. If the instructions below don't match, check [wkit-blender-plugin-import-export.md](../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md "mention") -> [#animations](../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#animations "mention") for the up-to-date workflow.
+Use the Wolvenkit Blender Plugin to [export your animation](../../../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#exporting-from-blender-1) as a .glb file. If the instructions below don't match, check [wkit-blender-plugin-import-export.md](../../../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md "mention") -> [#animations](../../../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#animations "mention") for the up-to-date workflow.
 
 1. This will open a file picker. Do the following things:
    * Check the `Animations` box on the right
@@ -196,7 +198,7 @@ Now it's time to import the file back into Wolvenkit.
 2. Click on `photomode__female__idle.glb` to select it and open the import settings panel.
 3. In the panel on the right, change `Target File Format` to Anims:
 
-<figure><img src="../../../../.gitbook/assets/animations_blender_wolvenkit_import.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_blender_wolvenkit_import.png" alt=""><figcaption></figcaption></figure>
 
 4. Hit the **Import Selected** button.
 
@@ -214,7 +216,7 @@ If all went well, entering photo mode will show your new pose.
 2. expand the `animations` array at the top of the file
 3. For each `animAnimSetEntry`, change the property `animation` -> `animBuffer` -> `numTracks` to 2
 
-<figure><img src="../../../../.gitbook/assets/animations_fix_twitching.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animations_fix_twitching.png" alt=""><figcaption></figcaption></figure>
 
 4. If that doesn't work, change the numTracks to `0`
 5. If that still doesn't work, make sure that your pose has **at least two keyframes** by going back to [#step-2-creating-the-animation](./#step-2-creating-the-animation "mention") and not skimming this time.
@@ -234,7 +236,7 @@ animation `anim_name` has no extra data, can't import!
 ```
 
 1. To make sure that the `.glb` file that you want to **import into** is okay, do a fresh [Wolvenkit export](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/tools/tools-import-export#export-tool) of your `.anim` with a Wolvenkit version from after February 10 2024 (>8.13 should be ok)
-2. Use the Wolvenkit Blender IO suite [**1.5.3**](https://github.com/WolvenKit/Cyberpunk-Blender-add-on/releases/tag/v1.5.3) **or greater** to [export as animation](../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#importing-into-wolvenkit). If the error does not go away, update the plugin.
+2. Use the Wolvenkit Blender IO suite [**1.5.3**](https://github.com/WolvenKit/Cyberpunk-Blender-add-on/releases/tag/v1.5.3) **or greater** to [export as animation](../../../../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#importing-into-wolvenkit). If the error does not go away, update the plugin.
 3. Import the .glb file into Wolvenkit again.
 
 ### My pose doesn't import!
@@ -272,7 +274,7 @@ $fst_root.001|Noesis Frames|Noesis Layer: Invalid Joint Transform, joint Armatur
 
 That is because there is ancient data in the template, which Wolvenkit doesn't know how to handle. Delete everything called "Noesis" from the list of animations below:
 
-<figure><img src="../../../../.gitbook/assets/animation_poses_delete_noesis.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/animation_poses_delete_noesis.png" alt=""><figcaption></figcaption></figure>
 
 ### "Look at camera" (from PhotoMode-EX, etc.) does not seem to have the correct range of motion
 

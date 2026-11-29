@@ -33,7 +33,7 @@ If I mess up, I unzip the backup file and overwrite the files in my mod folders.
    Save them somewhere in your computer. (I have a dedicated folder for Python scripts now)
    1. [**Convert Photomode XL files**](https://github.com/nut-boy/CyberpunkScripts/blob/main/convert_xl_for_photomodeNPV.py)
    2. [**Convert Photomode YAML files**](https://github.com/nut-boy/CyberpunkScripts/blob/main/convert_yaml_for_photomodeNPV.py)
-2. If it's your first time, follow the wiki guide for [running Python scripts.](../../../everything-else/running-python-scripts.md) Setup is fast and easy.
+2. If it's your first time, follow the wiki guide for [running Python scripts.](../../../../../everything-else/running-python-scripts.md) Setup is fast and easy.
 
 ### Processing the .xl files
 
@@ -46,9 +46,9 @@ python convert_xl_for_photomodeNPV.py
 ```
 
 4. The script will now ask you for the path to your mods folder
-   * Open [the-cyberpunk-2077-game-directory](../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/ "mention") in a Windows Explorer window
+   * Open [the-cyberpunk-2077-game-directory](../../../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/ "mention") in a Windows Explorer window
    * Browse to `archive/pc/mods`
-   * Copy the folder path. If you need help, check [#copying-the-folder-path](../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/#copying-the-folder-path "mention")
+   * Copy the folder path. If you need help, check [#copying-the-folder-path](../../../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/#copying-the-folder-path "mention")
 5. Right-click into the command window to paste the path (or press `Ctrl+V`)
 6. Hit Enter
 
@@ -68,9 +68,9 @@ python convert_yaml_for_photomodeNPV.py
 ```
 
 4. The script will now ask you for the path to your mods folder
-   1. Open [the-cyberpunk-2077-game-directory](../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/ "mention") in a Windows Explorer window
+   1. Open [the-cyberpunk-2077-game-directory](../../../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/ "mention") in a Windows Explorer window
    2. Browse to `r6/tweaks`
-   3. Copy the folder path. If you need help, check [#copying-the-folder-path](../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/#copying-the-folder-path "mention")
+   3. Copy the folder path. If you need help, check [#copying-the-folder-path](../../../../../../for-mod-users/users-modding-cyberpunk-2077/the-cyberpunk-2077-game-directory/#copying-the-folder-path "mention")
 5. Right-click into the command window to paste the path (or press `Ctrl+V`)
 6. Hit Enter
 

@@ -2,19 +2,25 @@
 description: Using Inverse Kinematics for easy posing
 ---
 
-# Easy IK based Posing
+# ARCHIVED Easy IK based Posing
 
 ## Summary
 
-This guide will show you how to make use the IK template for making poses.&#x20;
+<figure><img src="../../../../../../.gitbook/assets/warning_outdated_info.png" alt=""><figcaption></figcaption></figure>
 
-It has been originally [published by xbaebsae](https://xbaebsae.jimdofree.com/cyberpunk-2077-guides/cp2077-easy-ik-based-posing/) and ported to the wiki with permission.
+
+
+This guide will show you how to make use the IK template for making poses.
+
+It has been originally [published by xbaebsae](https://xbaebsae.jimdofree.com/cyberpunk-2077-guides/cp2077-easy-ik-based-posing/) and ported to the wiki with permission.\
+\
+Here is xbae's guide to posing: [click](https://xbaebsae.jimdofree.com/cyberpunk-2077-tutorials/cp2077-custom-poses-and-animations/)
 
 ### Wait, this is not what I want!
 
 * If you want to learn how to make poses, check [.](./ "mention")
-* If you want to familiarize yourself with Blender, check [blender-getting-started](../../../../for-mod-creators-theory/3d-modelling/blender-getting-started/ "mention")
-* To learn about Inverse Kinematics, check [animations-ik-and-fk.md](../../../../for-mod-creators-theory/files-and-what-they-do/file-formats/animations-.anims/animations-ik-and-fk.md "mention")
+* If you want to familiarize yourself with Blender, check [blender-getting-started](../../../../../../for-mod-creators-theory/3d-modelling/blender-getting-started/ "mention")
+* To learn about Inverse Kinematics, check [animations-ik-and-fk.md](../../../../../../for-mod-creators-theory/files-and-what-they-do/file-formats/animations-.anims/animations-ik-and-fk.md "mention")
 
 ### Requirements
 
@@ -93,11 +99,10 @@ Switch to edit mode and delete the selected bones.
 
 <figure><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=778x10000:format=jpg/path/sba7e152aa1a07327/image/i5d6f6a064fcba8d3/version/1713561536/image.jpg" alt=""><figcaption></figcaption></figure>
 
-Now you are done, your skeleton is cleaned to the old familiar one you used before.&#x20;
+Now you are done, your skeleton is cleaned to the old familiar one you used before.
 
 ## Getting the poses back into Cyberpunk
 
 The import process is the same as in [.](./ "mention") -> [#exporting](./#exporting "mention")
 
 > Hope you found this useful! Happy modding\~
-

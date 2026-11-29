@@ -15,7 +15,7 @@ This page contains **theory** about Cyberpunk's armature files.
 
 * To find out how armatures and meshes are connected, check [meshes-and-armatures-rigging](../../3d-modelling/meshes-and-armatures-rigging/ "mention")
 * To edit an armature, check [rig-deforming-for-v](../../../modding-guides/npcs/rig-deforming-for-v/ "mention")
-* For a hands-on guide, check [poses-animations-make-your-own](../../../modding-guides/animations/animations/poses-animations-make-your-own/ "mention")
+* For a hands-on guide, check [poses-animations-make-your-own](../../../modding-guides/animations/animations/making-your-own-custom-poses/archived-guides/poses-animations-make-your-own/ "mention")
 
 ## What's a rig?
 

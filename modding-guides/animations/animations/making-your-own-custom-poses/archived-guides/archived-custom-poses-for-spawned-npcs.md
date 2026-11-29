@@ -8,9 +8,11 @@
 As with AMM 2.0, this guide is rather obsolete, but will be kept archived!
 {% endhint %}
 
-![](../../../.gitbook/assets/0)
+<figure><img src="../../../../../.gitbook/assets/warning_outdated_info.png" alt=""><figcaption></figcaption></figure>
 
-![](<../../../.gitbook/assets/1 (4)>)
+![](../../../../../.gitbook/assets/0)
+
+![](<../../../../../.gitbook/assets/1 (4)>)
 
 What you’ll need :
 
@@ -21,7 +23,7 @@ What you’ll need :
   [(I recommend joining the CP77 Modding server to grab those!)](https://discord.gg/fvNFPhJh8h)\\
 * The WolvenKIT console (CP77Tools)
 
-![](../../../.gitbook/assets/2)
+![](../../../../../.gitbook/assets/2)
 
 I’ll assume you already know some basic modding\
 (extracting the files with the console or WKit etc)
@@ -34,13 +36,13 @@ For this tutorial, I’ll make an animation for **Mitch**, who uses the **Man Av
 
 The MAC locomotion **\[man\_average\_civilian\_locomotion.anims]** is located here **\[base\animations\npc\generic\_characters\male\_average\locomotion]**
 
-![](../../../.gitbook/assets/3)
+![](../../../../../.gitbook/assets/3)
 
 This will be the path of your mod!
 
 To grab an animation, you’ll have to go into the Animations folder, there you’ll see multiple other folders- the \[**main\_quests**] and **\[side\_quests]** have unique animations not used by any other characters outside of that that specific quest!
 
-![](<../../../.gitbook/assets/4 (3)>)
+![](<../../../../../.gitbook/assets/4 (3)>)
 
 For example, q103 is Ghost Town, the start of Panam’s quest line
 
@@ -52,19 +54,19 @@ Once pasted and renamed, you can now open the .anims file in 010!
 
 A lot of .anims file actually have multiple animation inside of it to choose from, simply open the \[**struct DATA**] handle to expand the list. Since mine is an unique animation, there’s only one \[**animAnimation**]
 
-![](../../../.gitbook/assets/5)
+![](../../../../../.gitbook/assets/5)
 
 I’ll now click on the \[CNAMES] handle and use the PASTE script
 
 (I recommend setting a shortkey, you’ll use it a lot for custom poses among other things!)
 
-![](<../../../.gitbook/assets/6 (2)>)
+![](<../../../../../.gitbook/assets/6 (2)>)
 
 A window should pop up asking for an input : Here, type \[**idle\_stand**]
 
 (this is the name of the idle animation the NPCs use when spawned!)
 
-![](../../../.gitbook/assets/7)
+![](../../../../../.gitbook/assets/7)
 
 This will add a new CNAME to the list. Now, go back into \[**struct DATA**] and open up the \[**animAnimation**] you wish to grab!
 
@@ -72,10 +74,10 @@ The new CNAME we added will automatically be the last one in the list, not wasti
 
 Click on the OG name and simply put **500** with the numpad to change the CNAME to \[**idle\_stand**]
 
-![](<../../../.gitbook/assets/8 (2)>)
+![](<../../../../../.gitbook/assets/8 (2)>)
 
 Save your file and pack your mod! You’re done!
 
 Load a save file, spawn any character using the MAC locomotion and VOILA 💛
 
-![](<../../../.gitbook/assets/9 (1)>)
+![](<../../../../../.gitbook/assets/9 (1)>)

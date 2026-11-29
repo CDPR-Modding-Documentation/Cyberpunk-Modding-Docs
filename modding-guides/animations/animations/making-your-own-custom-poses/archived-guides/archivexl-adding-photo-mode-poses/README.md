@@ -2,9 +2,13 @@
 description: How to hook up custom photo mode poses with ArchiveXL
 ---
 
-# ArchiveXL: adding Photo Mode Poses
+# ARCHIVED: ArchiveXL: adding Photo Mode Poses
 
 ## Summary <a href="#summary" id="summary"></a>
+
+<figure><img src="../../../../../../.gitbook/assets/warning_outdated_info.png" alt=""><figcaption></figcaption></figure>
+
+
 
 **Published**: May 09 2023 **by @manavortex**\
 **Last documented update:** December 17 2024 **by @manavortex**
@@ -20,11 +24,11 @@ This guide will walk you through **adding poses** to Cyberpunk 2077's photo mode
 ### Wait, this is not what I want!
 
 * To make poses from scratch, check [poses-animations-make-your-own](../poses-animations-make-your-own/ "mention")
-* To scale poses/animations, check [scaling-poses-animations.md](../scaling-poses-animations.md "mention")
+* To scale poses/animations, check [scaling-poses-animations.md](../../../scaling-poses-animations.md "mention")
 
 ### Prerequisites:
 
-We will hook up an existing `.anims` file to photo mode. If you don't have one, you can find a dummy file in the AMM [pose guide](../amm-collab-anims-poses.md).
+We will hook up an existing `.anims` file to photo mode. If you don't have one, you can find a dummy file in the AMM [pose guide](../../../amm-collab-anims-poses.md).
 
 **Tool versions:**
 
@@ -73,21 +77,21 @@ We usually do this at the very end and I'm leaving you alone with it. However, t
 
 Here's how your project should look when you're done.
 
-<figure><img src="../../../../.gitbook/assets/axl_photo_mode_rename_files_folders.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/axl_photo_mode_rename_files_folders.png" alt=""><figcaption></figcaption></figure>
 
 1. Select the highlighted `tutorial` folder and press f2. This will open the rename dialogue.
 2.  Change its name, and check the `Update in project files?` box
 
-    <figure><img src="../../../../.gitbook/assets/axl_photomode_2_2_rename_folder.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/axl_photomode_2_2_rename_folder.png" alt=""><figcaption></figcaption></figure>
 3. Do the same for the `netrunner_making_poses` folder (you want your file structure to be as tidy as it can be - future you will thank you for it)
 4. Switch your project browser to the resources tab and open `photomode_poses_tutorial.xl` in notepad++:
 
-<figure><img src="../../../../.gitbook/assets/axl_photomode_edit_xl_file.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/axl_photomode_edit_xl_file.png" alt=""><figcaption></figcaption></figure>
 
 5. Use `Edit` -> `Replace` (Keyboard shortcut: `Ctrl+H`) to open the search and replace menu. Replace the old path with your new path:\
    `tutorial\animations\netrunner_making_poses` -> `your_beautiful_name\animations\your_cool_new_pose_pack`
 
-<figure><img src="../../../../.gitbook/assets/axl_photomode_search_and_replace_repathing.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/axl_photomode_search_and_replace_repathing.png" alt=""><figcaption></figcaption></figure>
 
 6. Hit "Replace All"
 7. Save your file (Keyboard shortcut: `Ctrl+S`)
@@ -168,7 +172,7 @@ localization:
 You have to adjust the paths under `set` and `en-us` to your new changed folder structure.
 
 {% hint style="info" %}
-If you want to support more body types from the Nibbles Replacer, you can [switch to the Mod Browser](../../../analysing-other-mods/) and enter the following search query to find all the entities:\
+If you want to support more body types from the Nibbles Replacer, you can [switch to the Mod Browser](../../../../../analysing-other-mods/) and enter the following search query to find all the entities:\
 `base\characters\entities\photomode_replacer > .ent`
 {% endhint %}
 
@@ -190,15 +194,15 @@ You can name this file whatever you want, just make sure that you change the pat
 * The green text is the name that will show up in photo mode.\
   `femaleVariant` is the default key - if you don't need different pose names for the male body gender, leave it empty.
 
-<figure><img src="../../../../.gitbook/assets/archivexl_photomode_json.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/archivexl_photomode_json.png" alt=""><figcaption></figcaption></figure>
 
 ### The .anim file(s)
 
-If you have created your own animations (as a [replacer](https://xbaebsae.jimdofree.com/cyberpunk-2077-tutorials/cp2077-custom-poses-and-animations/) or for [AMM](../amm-collab-anims-poses.md)), then you are already familiar with this kind of file. If not, it is time to appropriate one from the game files - pick any, since the process is just like with a replacer.
+If you have created your own animations (as a [replacer](https://xbaebsae.jimdofree.com/cyberpunk-2077-tutorials/cp2077-custom-poses-and-animations/) or for [AMM](../../../amm-collab-anims-poses.md)), then you are already familiar with this kind of file. If not, it is time to appropriate one from the game files - pick any, since the process is just like with a replacer.
 
 Just as a reminder, here's how they look:
 
-<figure><img src="../../../../.gitbook/assets/archivexl_photomode_anim.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/archivexl_photomode_anim.png" alt=""><figcaption></figcaption></figure>
 
 You will need the green text in your [.yaml file](./#the-.yaml-file).
 
@@ -229,7 +233,7 @@ I recommend doing search and replace on `netrunner_making_poses`, because it's u
 * `PhotoModePoseCategories.netrunner_making_poses`: This is the name of the category, used to assign individual pose entries to your category.
 * `displayName:` This must match the `secondaryKey` in your .json
 
-<figure><img src="../../../../.gitbook/assets/archivexl_photomode_yaml_1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/archivexl_photomode_yaml_1.png" alt=""><figcaption></figcaption></figure>
 
 #### Define the pose entries
 
@@ -239,7 +243,7 @@ If one of your poses is called `idle_stand`, that will break a bunch of other mo
 
 Now comes a long list of entries. They'll look like this:
 
-<figure><img src="../../../../.gitbook/assets/archivexl_photomode_yaml_2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/archivexl_photomode_yaml_2.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="success" %}
 You need to add one of those for every pose from your .anim file that you want to show up in photo mode.
@@ -348,7 +352,7 @@ Characters with `*AddPoses` will use the poses defined under `&AddPoses`. If you
 
 An entry without YAML anchors, where poses are manually appended to each character, looks like this:
 
-<figure><img src="../../../../.gitbook/assets/archivexl_photomode_yaml_3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/archivexl_photomode_yaml_3.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 The entries in the list **must** match the unique keys that you've defined in the second block, and you need one entry per pose.
@@ -360,7 +364,7 @@ If you have different names for differently-gendered poses, you need to use the 
 
 Before you can share your pose pack, you need to **change the paths**. If you don't and the next modder **also** doesn't, then only one of your mods will work.
 
-You can find a full guide on changing the paths [here](../../../items-equipment/moving-and-renaming-in-existing-projects.md).
+You can find a full guide on changing the paths [here](../../../../../items-equipment/moving-and-renaming-in-existing-projects.md).
 
 If you rename files or folders under resources, remember to delete the old control files from your game directory.
 
@@ -389,7 +393,7 @@ It is possible to have certain props spawned automatically. **However, this feat
 In your .yaml file (`r6/tweaks/your_beautiful_name/your_cool_new_pose_pack.yaml`), add the `acceptedWeaponConfig` attribute.
 
 {% hint style="info" %}
-Find a list of the potential entries under [poses-animations.md](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md "mention") ->[#acceptedweaponconfig](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md#acceptedweaponconfig "mention")
+Find a list of the potential entries under [poses-animations.md](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md "mention") ->[#acceptedweaponconfig](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md#acceptedweaponconfig "mention")
 {% endhint %}
 
 <figure><img src="https://i.imgur.com/QHdVuNb.png" alt=""><figcaption><p>I'm using KNIFE as example</p></figcaption></figure>
@@ -406,7 +410,7 @@ You can limit the availability of poses by setting a `poseStateConfig`. For exam
 </strong></code></pre>
 
 {% hint style="info" %}
-Find a list of the potential entries under [poses-animations.md](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md "mention") -> [#posestateconfig](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md#posestateconfig "mention")
+Find a list of the potential entries under [poses-animations.md](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md "mention") -> [#posestateconfig](../../../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-tweak-ids/poses-animations.md#posestateconfig "mention")
 {% endhint %}
 
 Once installed, it will be in the same folder as the `.archive` file for your mod — so you should name it `your_mod_name.archive.xl`
@@ -418,7 +422,7 @@ Your file should look like this:
 <summary>What do these things do?</summary>
 
 * `animations:`
-  * `entity:` The relative path to the [**photomode scope**](../../../../for-mod-creators-theory/core-mods-explained/archivexl/archivexl-resource-patching/#distributed-patching-scopes) for patching. There are five of them in total; you can delete the ones you don't need.
+  * `entity:` The relative path to the [**photomode scope**](../../../../../../for-mod-creators-theory/core-mods-explained/archivexl/archivexl-resource-patching/#distributed-patching-scopes) for patching. There are five of them in total; you can delete the ones you don't need.
   * `set:` The relative path to the .anims file in your Wolvenkit project.
 * `localization`
   * `onscreens/en-us:` A file with translation strings. Holds the name of your photo mode pose set.
@@ -462,7 +466,7 @@ The .xl is now updated to support vanilla Photomode NPC and Photomode NPV!
 
 An entry without YAML anchors, where poses are manually appended to each character, looks like this:
 
-<img src="../../../../.gitbook/assets/archivexl_photomode_yaml_3.png" alt="" data-size="original">
+<img src="../../../../../../.gitbook/assets/archivexl_photomode_yaml_3.png" alt="" data-size="original">
 
 If your pose lists are identical, you can use one anchor (`&AddPoses`), and treat the second body gender like any of the NPC pose sets.
 

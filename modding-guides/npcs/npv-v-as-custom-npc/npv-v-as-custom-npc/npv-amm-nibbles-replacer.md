@@ -13,7 +13,7 @@ This page shows you how to **add your NPV to Photomode's spawnable character lis
 
 ### Wait, this is not what I want!
 
-* If you want to update your custom pose packs to work with photo mode NPCs, check [archivexl-adding-photo-mode-poses](../../../animations/animations/archivexl-adding-photo-mode-poses/ "mention")
+* If you want to update your custom pose packs to work with photo mode NPCs, check [archivexl-adding-photo-mode-poses](../../../animations/animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/ "mention")
 * For an overview of files involved in photo mode appearances, check [cheat-sheet-photo-mode.md](../../../../for-mod-creators-theory/references-lists-and-overviews/cheat-sheet-photo-mode.md "mention")
 * If you want to add more appearances to vanilla photomode NPCs, check [xBaebsae's tutorial](https://xbaebsae.jimdofree.com/cyberpunk-2077-guides/cp2077-expand-appearances-in-photomode-npcs/)
 * If you are trying to make or edit a NPV Nibbles replacer, read on. Nibbles Replacer is no longer compatible as of patch 2.2, and this guide will show you how to make a new Photomode NPV.
@@ -274,7 +274,7 @@ Alternatively, you can search "Items." in the Tweak Browser in Wolvenkit and fin
 
 ### My custom poses aren't working!
 
-* If you want to update your custom pose packs to work with photo mode NPCs, check [updating-photomode-pose-packs-for-2.2.md](../../../animations/animations/archivexl-adding-photo-mode-poses/updating-photomode-pose-packs-for-2.2.md "mention")
+* If you want to update your custom pose packs to work with photo mode NPCs, check [updating-photomode-pose-packs-for-2.2.md](../../../animations/animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/updating-photomode-pose-packs-for-2.2.md "mention")
 
 ### My NPV isn't showing up in Photomode!
 

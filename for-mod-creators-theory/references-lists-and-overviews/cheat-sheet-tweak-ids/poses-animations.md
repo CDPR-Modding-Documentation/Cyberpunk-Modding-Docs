@@ -7,11 +7,11 @@ description: Cheat Sheets for poses and animations
 ## Summary
 
 **Published**: Apr 27 2024 by [Grovac](https://app.gitbook.com/u/Ne54NDwXrgYY0CMvu8DUHptw0Ou2 "mention"), based on research by [Apart](https://app.gitbook.com/u/M4VsHKJyn3PakV5tOmAF87H61wh2 "mention")\
-**Last documented update**: Dec 17 2024 by [manavortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")
+**Last documented update**: Dec 17 2024 by [mana vortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")
 
 ## AcceptedWeaponConfig
 
-You can use this to spawn [poses with props](../../../modding-guides/animations/animations/archivexl-adding-photo-mode-poses/#spawning-props-with-the-pose).
+You can use this to spawn [poses with props](../../../modding-guides/animations/animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/#spawning-props-with-the-pose).
 
 ```
 POSE_WEAPON_ASSAULTRIFLE
@@ -40,7 +40,7 @@ POSE_WEAPON_FISTS
 
 ## poseStateConfig
 
-You can use this to [limit pose availability](../../../modding-guides/animations/animations/archivexl-adding-photo-mode-poses/#pose-conditions-optional).
+You can use this to [limit pose availability](../../../modding-guides/animations/animations/making-your-own-custom-poses/archived-guides/archivexl-adding-photo-mode-poses/#pose-conditions-optional).
 
 {% hint style="warning" %}
 Adding a `poseStateConfig` will cause your pose to be **hidden** in other circumstances. This might confuse users and lead to bug reports, so use it sparingly.

@@ -10,19 +10,13 @@ This page and its subpages contain links to guides about making animations and p
 
 For individual guides, please check the sub-pages in the navigation tree or use the "Next" button at the bottom of this page to browse through.
 
-### [poses-animations-make-your-own](poses-animations-make-your-own/ "mention")
+### [Making your own custom Poses!](making-your-own-custom-poses/)
 
-This guide will teach you how to make your own static poses in Blender and import them into an existing .anim file.
-
-You can use the same process to make photo mode replacers or create animations with multiple keyframes.
+This guide will teach you how to set up a Wolvenkit Pose Project, making your own static poses in Blender and exporting them into the Game with the help of ArchiveXL and TweakDB.
 
 ### [amm-collab-anims-poses.md](amm-collab-anims-poses.md "mention")
 
 This walks you through the process of hooking an existing `.anims` file up with AppearanceMenuMod.
-
-### [archivexl-adding-photo-mode-poses](archivexl-adding-photo-mode-poses/ "mention")
-
-How to add standalone poses to photo mode (rather than making replacers)
 
 ### [custom-facial-expressions.md](../facial-animations/custom-facial-expressions.md "mention")
 

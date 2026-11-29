@@ -18,12 +18,12 @@ Retargeting is also useful for Static poses packs to avoid shrinked shoulders wh
 
 > To learn about making animations and pose packs, check the [..](../ "mention") category, such as
 
-* [poses-animations-make-your-own](poses-animations-make-your-own/ "mention")
+* [poses-animations-make-your-own](making-your-own-custom-poses/archived-guides/poses-animations-make-your-own/ "mention")
 * [amm-collab-anims-poses.md](amm-collab-anims-poses.md "mention")
 
 If you're here looking to retagert your Static Poses Pack, I recommend checking this other [**Retargeting Tutorial**](https://docs.google.com/document/d/1CrPTKiGJzy2Tj_klJVHhRdXZgqD7yC2ZsJuRu9nqQuc/edit) by **Halkuonn**, which uses a different plugin better suited for static poses
 
-### <mark style="color:blue;">▶</mark> <mark style="color:yellow;">Requirements</mark>&#x20;
+### <mark style="color:blue;">▶</mark> <mark style="color:yellow;">Requirements</mark>
 
 _<mark style="color:yellow;">— Updated on 28/06/2026 by PinkyDude</mark>_
 
@@ -31,13 +31,11 @@ If you're unable to retarget your animation using the **latest** Blender and Rok
 
 {% include "../../../.gitbook/includes/wkit-blender-plugin-current-version.md" %}
 
-
-
 * Latest version of [WolvenKit](../../../for-mod-creators-theory/modding-tools/wolvenkit.md)
-* &#x20;[**Blender**](../../../for-mod-creators-theory/3d-modelling/blender-getting-started/) **4.1**&#x20;
-* &#x20;[**Blender CP77 Plugin**](../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#summary) **1.5.5.2**
+* [**Blender**](../../../for-mod-creators-theory/3d-modelling/blender-getting-started/) **4.1**
+* [**Blender CP77 Plugin**](../../../for-mod-creators-theory/modding-tools/wolvenkit-blender-io-suite/wkit-blender-plugin-import-export.md#summary) **1.5.5.2**
 * **Rokoko 1.4.1**
-* General modding and [pose making](poses-animations-make-your-own/) knowledge
+* General modding and [pose making](making-your-own-custom-poses/archived-guides/poses-animations-make-your-own/) knowledge
 
 ![](../../../.gitbook/assets/pkd_retargeting_animations_1.gif)
 
@@ -80,7 +78,7 @@ Close up everything else 👀
 Now that everything’s ready for the retargeting, we need to grab our files\
 For the first part of this tutorial, we'll retarget a **vanilla animation to another rig**
 
-If you don’t have them already, you'll need to grab [**Angy’s pose templates**](poses-animations-make-your-own/#download-the-template-files)
+If you don’t have them already, you'll need to grab [**Angy’s pose templates**](making-your-own-custom-poses/archived-guides/poses-animations-make-your-own/#download-the-template-files)
 
 <figure><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe_pZTuUnet-U1YD8y4Ev8-N3MQy5if_pg_QpbVGsAbdO0jloQNZPwwk5EHMzFU8TAvuEH5v1m2pww5AF3TybpVOLxhPNFR3b2DikIqcbixImN0VKp4Gxwl97utPixFwWmkGuJw?key=-34AOAcLx7ftX-VWeAWU2Q" alt=""><figcaption><p>xBaebsae's Animations Templates</p></figcaption></figure>
 
@@ -160,7 +158,7 @@ If the previewed animation isn't complete or you wish to see it loop correctly, 
 
 <figure><img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXd2GgRL5umEIC0sADa44fBjNzjFUcm4-jsax2cGem_r9d1o8zdOZcNIGbsSfWiuDzXciNVtic2nMpNVwBBkxWbsPOT6RhSzuV9lCYKTz6Hk5OWgOlk-N_e3FmJ38hoQptrp5hidBw?key=-34AOAcLx7ftX-VWeAWU2Q" alt=""><figcaption></figcaption></figure>
 
-If you're happy with the retargeting, you can follow the regular [**Pose Making** worflow](poses-animations-make-your-own/#summary)
+If you're happy with the retargeting, you can follow the regular [**Pose Making** worflow](making-your-own-custom-poses/archived-guides/poses-animations-make-your-own/#summary)
 
 Switch to the **Nonlinear Animation** menu
 
