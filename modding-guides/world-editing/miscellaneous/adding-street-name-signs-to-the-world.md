@@ -13,7 +13,7 @@ This guide is intended for peope who wish to:
 ### Pre-requisites
 
 * have WolvenKit installed
-* have World Builder installed, preferably Akiway's fork: [https://github.com/Akiway/CP77\_entSpawner](https://github.com/Akiway/CP77_entSpawner)
+* have World Builder version 2.0.0 or newer installed [https://www.nexusmods.com/cyberpunk2077/mods/20660](https://www.nexusmods.com/cyberpunk2077/mods/20660)
 * for adding new street names, TweakXL will need to be installed
 
 ## Creating a sign and editing its data
@@ -46,7 +46,7 @@ You may notice that there are several other entries which also refer to street s
 
 `streetSignTDBID` is used for highway signs, where `streetNameSignTDBID` will have no effect (i.e. the opposite of the small street signs, thank you dark souls).
 
-<sub>Imagine if someone finished a mod adding a load of signs using</sub> <sub></sub><sub>`handle:inkTweakDBIDSelector | signSelector`</sub> <sub></sub><sub>before realising that</sub> <sub></sub><sub>`streetNameSignTDBID`</sub> <sub></sub><sub>is much better and easier to edit, that'd be crazy.</sub>
+<sub>Imagine if someone finished a mod adding a load of signs using</sub> <sub>`handle:inkTweakDBIDSelector | signSelector`</sub> <sub>before realising that</sub> <sub>`streetNameSignTDBID`</sub> <sub>is much better and easier to edit, that'd be crazy.</sub>
 {% endhint %}
 
 ### Where to find street name TweakDBIDs
@@ -171,7 +171,7 @@ You may have noticed that the signs in the screenshots are different colours to 
 Open that file in WolvenKit (you can get to it more easily by just searching `generic_street_name_sign.inkstyle`). Double click it to add it to the mod, and then hover over it in the files on the left and click the blue icon to edit it.
 
 {% hint style="info" %}
-While ArchiveXL can probably be used to edit the colours without conflicts between mods, there is no point. The file is small and does one specific thing, and it seems a very unlikely scenario that multiple mods would edit different parts of the file, and a user would want those edits combined.
+While ArchiveXL can probably be used to edit the colours without conflicts between mods, there is no point if just overwriting colours for the vanilla districts. If multiple people create mods that add new districts to the game with custom sign colours, then it would be worth doing it via ArchiveXL.
 {% endhint %}
 
 Under `styles`, there are 18 entries - one for each sub district + a default.
@@ -189,9 +189,13 @@ I will edit the style for Japan Town as an example. Expanding entry 9 and `prope
 <figure><img src="../../../.gitbook/assets/street-sign-creation_inkstyle-japantown.png" alt=""><figcaption></figcaption></figure>
 
 * `sign.StreetNameColour` - the main text of the street name
-* `sign.BackgroundColour` - the colour of the background (duh). for highway signs, this applies additively on top of their grey background, so you cannot give them a black background (sad face emoji).
+* `sign.BackgroundColour` - the colour of the background, see note below for more info on highway signs
 * `sign.FooterColour` - the bar at the bottom which has the district/sub district names
 * The gradients do not appear to have an effect, so I will ignore them
+
+{% hint style="info" %}
+The smaller street name signs use material `base\materials\screen\screen_advert.mi` on their mesh which displays the name. The larger highway signs use `base\fx\_shaders\diode_pavements_ui.mt` which doesn't allow fully black colours to be used (the colour is added on top of the grey background, so dark colours add nothing and it stays grey). It is possible to replace the material on the highway sign panel mesh with `screen_advert.mi`, however I have had issues where sometimes the old material is still used which I cannot find a reason for. So try at your own risk if you wish.
+{% endhint %}
 
 Within each colour property, the value of each colour channel can be edited.
 
@@ -233,4 +237,3 @@ JapanTown.WikiSt:
 <figure><img src="../../../.gitbook/assets/street-sign-creation_all-things-combined-wkit.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/street-sign-creation_all-things-combined-sign.png" alt=""><figcaption></figcaption></figure>
-
