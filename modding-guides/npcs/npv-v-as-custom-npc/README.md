@@ -18,7 +18,7 @@ For a documentation of the previous process, check [npv-v-as-custom-npc](npv-v-a
 
 • [Appearance Menu Mod](https://www.nexusmods.com/cyberpunk2077/mods/790) 2.17.0+ - To switch your NPV's outfits, or use installed pose packs.
 
-• [Appearance Runtime Plugin](https://www.nexusmods.com/cyberpunk2077/mods/35126) 1.9.0+ - Required for both to work&#x20;
+• [Appearance Runtime Plugin](https://www.nexusmods.com/cyberpunk2077/mods/35126) 1.9.0+ - Required for both to work
 
 • [Photomode-EX](https://www.nexusmods.com/cyberpunk2077/mods/18839) - If you wish for your NPV to be useable in Photomode
 
@@ -34,15 +34,15 @@ The following video demonstrates the process of creating your NPV in minutes:
 
 {% embed url="https://youtu.be/aSfv1A8gZ44?t=243" %}
 
-### Step-by-step guide:&#x20;
+### Step-by-step guide:
 
-1. Start your game, and open Photomode&#x20;
+1. Start your game, and open Photomode
 2. Open Appearance Creator Mod
 3. Target your V (this will be displayed in the Editor tab)
 4. Go to NPV tab, and give your NPV a unique name
-5. Name your current outfit in the Look Name box and click "Save Look" Your game will freeze for a minute while it creates the NPV files, be patient and do not panic!&#x20;
-6. (Optional: You can create as many new outfits as you wish at this time, or additional outfits can be added after NPV installation - process below)&#x20;
-7. Create a Photomode icon (a 100x100px image of your V), save it as "icon.png" or "icon.jpg", and place in your NPV folder (`Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceCreatorMod\NPV\[your_NPV_name]`) or click "Capture Icon" and ACM will make one for you
+5. Name your current outfit in the Look Name box and click "Save Look" Your game will freeze for a minute while it creates the NPV files, be patient and do not panic!
+6. (Optional: You can create as many new outfits as you wish at this time, or additional outfits can be added after NPV installation - process below)
+7. Create a Photomode icon (a 100x100px image of your V), save it as "icon.jpg", and place in your NPV folder (`Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceCreatorMod\NPV\[your_NPV_name]`) or click "Capture Icon" and ACM will make one for you
 8. Click "Create NPV"
 9. From here, click "Install", then restart your game and your new NPV will appear in AMM and Photomode ready to use
 10. (Optional) If you wish to share your NPV with others, click the "Share" button - this will create a .zip file in your NPV folder that you can share. _If you intend to share your NPV publicly, be sure you have the author's permission for any mods used!_
@@ -65,7 +65,5 @@ This section describes the process for creating, saving and exporting custom out
 3. Switch to "Appearances" tab
 4. Input a unique tag and appearance name
 5. Click "Export", outfit will appear in AMM and ACM whenever the NPV is targeted
-
-
 
 Thanks again to MaximiliumM for the incredible update to ACM, and PhantomRayne for the tutorial video!
