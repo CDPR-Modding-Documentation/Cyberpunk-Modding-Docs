@@ -5,7 +5,7 @@ description: Common Problems and How to Fix Them
 # First Person Perspective Fixes
 
 **Published:** October 08 2023 by [FronkenZeepa](https://app.gitbook.com/u/pj9Ccv6IrMVhmNUW9HVbn6CYZ2B2 "mention")\
-**Last documented update:** August 30 2026 by [LadyLea](https://app.gitbook.com/u/uy45wfp6e4cKEXzUyO30l7kuNmI3 "mention")
+**Last documented update:** Dec 4 2026 by [mana vortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")
 
 In this guide, I will do my best to address the most common first person issues I've seen, and how to fix them.
 
@@ -77,17 +77,17 @@ Instead of `renderPlane`, you can also use `renderPlaneLeftArm` and `renderPlane
 
 Turns out not only the hands/sleeves can have issues in FPP but also legs. Credits to [Apzurv|EzioMaverick](https://www.nexusmods.com/profile/Apzurv) for the previews and solution.
 
-<figure><img src="../../.gitbook/assets/1. BEFORE - ISSUE - Drawing your weapon makes the legs invisible.png" alt=""><figcaption><p>BEFORE - No fix is implemented </p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1. BEFORE - ISSUE - Drawing your weapon makes the legs invisible.png" alt=""><figcaption><p>BEFORE - No fix is implemented</p></figcaption></figure>
 
 If you encounter a similar situation as shown in the preview above, most specifically when you draw your weapon in first person, the legs become invisible. This occurs either when you equip a leg garment or a full body garment.
 
 #### Solution
 
-1. In the .ent file of the leg garment, leave the `renderingPlaneAnimationParam` section empty. If it has `renderPlane` included, it causes the issue shown in the _BEFORE_ preview. `renderPlane` is mostly needed for the arm related stuff.&#x20;
+1. In the .ent file of the leg garment, leave the `renderingPlaneAnimationParam` section empty. If it has `renderPlane` included, it causes the issue shown in the _BEFORE_ preview. `renderPlane` is mostly needed for the arm related stuff.
 
 <figure><img src="../../.gitbook/assets/2.5. SOLUTION - ISSUE FIXED - Drawing your weapon makes the legs invisible.png" alt=""><figcaption></figcaption></figure>
 
-You only use `renderPlane` on sleeves/gloves of your outfit's fpp appearance as shown in [Problem #1](first-person-perspective-fixes.md#problem-1-your-sleeves-render-behind-your-arms).&#x20;
+You only use `renderPlane` on sleeves/gloves of your outfit's fpp appearance as shown in [Problem #1](first-person-perspective-fixes.md#problem-1-your-sleeves-render-behind-your-arms).
 
 Always separate your sleeves/gloves into a submesh, that you can reference via a different component in the .ent file. And use `renderPlane`.
 
@@ -103,35 +103,49 @@ That way your sleeves don't render below your hands when guns are equipped and y
 
 To fix this problem, you need to **hide** your item in first person perspective.
 
-This part of the guide will show you how to turn the entire item invisible. If you don't want that, check [#problem-3-partial-hiding-justdraculathings](first-person-perspective-fixes.md#problem-3-partial-hiding-justdraculathings "mention")
+This part of the guide will show you how to turn the entire item invisible. If you don't want that, check [#problem-4-partial-hiding-justdraculathings](first-person-perspective-fixes.md#problem-4-partial-hiding-justdraculathings "mention")
 
 ### Solution
+
+1. Open the item's [root entity](first-person-perspective-fixes.md#checking-the-root-entity) and expand its `tags` array at the bottom. Check if you can see a tag called DynamicAppearances
+2. If yes, go to [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention").
+3. If not, you should [convert the item to use dynamic appearances](adding-new-items/archivexl-dynamic-variants/#the-root_entity) so you can stick to the rest of the guide. Alternatively, check the expandable box below.
+
+<details>
+
+<summary></summary>
 
 1. This fix starts in the `.yaml` file (which should live under your Wolvenkit project's `resources` folder in the subfolder `r6/tweaks`, perhaps in a subfolder).
    * If you are editing someone else's mod, you need to copy their `.yaml` to your project. If you don't know which file that is, check their Nexus mod files, as it will be part of the original .zip file.
 
 {% hint style="info" %}
-If you don't have a yaml because you're changing an in-game item for some reason, you need to start at [#fixing-the-root-entity](first-person-perspective-fixes.md#fixing-the-root-entity "mention"). If you [convert it to a dynamic appearance](adding-new-items/archivexl-dynamic-variants/#the-root_entity), you can stick to these parts in the rest of the guide.
+If you don't have a yaml because you're changing an in-game item for some reason, you need to start at [#checking-the-root-entity](first-person-perspective-fixes.md#checking-the-root-entity "mention"). If you [convert it to a dynamic appearance](adding-new-items/archivexl-dynamic-variants/#the-root_entity), you can stick to these parts in the rest of the guide.
 {% endhint %}
 
-2. Open the file in any text editor (recommended: [**Notepad++**](https://notepad-plus-plus.org/downloads/))
-3.  Helpful documentation on .yaml files resides [here](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators/modding-guides/items-equipment/adding-new-items/archive-xl-item-structure-explained#the-control-file-yourmodname.yaml). Hopefully it looks something like this:
+1. Open the file in any text editor (recommended: [**Notepad++**](https://notepad-plus-plus.org/downloads/))
+2.  Helpful documentation on .yaml files resides [here](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators/modding-guides/items-equipment/adding-new-items/archive-xl-item-structure-explained#the-control-file-yourmodname.yaml). Hopefully it looks something like this:
 
     <figure><img src="../../.gitbook/assets/image (144).png" alt=""><figcaption><p>This is my example .yaml file with only <em>one</em> entry. Yours might have more.</p></figcaption></figure>
-4. Check if there is something called `$instances`. If yes, the mod is using [archivexl-dynamic-variants](adding-new-items/archivexl-dynamic-variants/ "mention") and you are done here — go to [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention")
-5. Find the line `appearanceSuffixes`_. IIf it is missing or empty,_ **do not add it** – use [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention") instead.
-6.  If you have `itemsFactoryAppearanceSuffix.Camera` in your appearanceSuffixes array, you are dealing with [#legacy-variants-hiding-fpp](first-person-perspective-fixes.md#legacy-variants-hiding-fpp "mention").
+3. Find the line `appearanceSuffixes`_. IIf it is missing or empty,_ **do not add it** – use [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention") instead.
+4.  If you have `itemsFactoryAppearanceSuffix.Camera` in your appearanceSuffixes array, you are dealing with [#legacy-variants-hiding-fpp](first-person-perspective-fixes.md#legacy-variants-hiding-fpp "mention").
 
     <figure><img src="../../.gitbook/assets/image (145).png" alt=""><figcaption><p>Hopefully, you won't find this in there. If you do: be careful, this mod is an antiquity! :D</p></figcaption></figure>
+
+</details>
 
 ### Legacy variants: hiding FPP
 
 {% hint style="info" %}
-For dynamic appearances (if the yaml has a key called `$instances`), go to [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention")
+In the year of our Lord 2027, you shouldn't encounter many legacy mods and everything should use dynamic appearances (see [#dynamic-variants-hiding-fpp](first-person-perspective-fixes.md#dynamic-variants-hiding-fpp "mention")).&#x20;
+
+If you have found an ancient mod, you should [convert it to a dynamic appearance](adding-new-items/archivexl-dynamic-variants/#the-root_entity). If you like suffering, expand the box below.
 {% endhint %}
 
-1. Switch back to Wolvenkit.
-2. Open the [root entity (.ent)](https://github.com/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs/blob/main/for-mod-creators-theory/files-and-what-they-do/file-formats/entity-.ent-files#root-entity) file (it should have an array called `appearances`)
+<details>
+
+<summary>I love to suffer! Show me how to edit legacy mods!</summary>
+
+1. Open the [root entity (.ent)](https://github.com/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs/blob/main/for-mod-creators-theory/files-and-what-they-do/file-formats/entity-.ent-files#root-entity) file (it should have an array called `appearances`)
 
 <figure><img src="../../.gitbook/assets/image (146).png" alt=""><figcaption></figcaption></figure>
 
@@ -161,6 +175,8 @@ This will not work with [archivexl-dynamic-variants](adding-new-items/archivexl-
        3. change the `appearanceName` to `default`
 
     <figure><img src="../../.gitbook/assets/first_person_appearance_suffixes.png" alt=""><figcaption><p>Should look like this now.</p></figcaption></figure>
+
+</details>
 
 ### Dynamic variants: Hiding FPP
 
@@ -216,24 +232,38 @@ Fixing this is very similar to Problem #2, just with a few extra steps.
 
 ### Solution
 
+<details>
+
+<summary>For legacy mods, expand this box</summary>
+
 1. Create an additional FPP appearance by following the steps in [#hiding-fpp-via-appearance-definition](first-person-perspective-fixes.md#hiding-fpp-via-appearance-definition "mention"). **Skip 2.4.3 and 2.4.4**.
 2. The `depotPath` should point at the same .app file as the \&TPP appearance.
 3. Change the value for appearanceName. For example, add \_fpp
 
 <figure><img src="../../.gitbook/assets/first_person_root_ent_app.png" alt=""><figcaption></figcaption></figure>
 
-4. Open your .app file and expand the `appearances` array.
+
+
+1. Open your .app file and expand the `appearances` array.
 
 {% hint style="info" %}
 You need to repeat the following steps for every appearance in the .app.
 {% endhint %}
 
-5. Select an appearance and duplicate it
-6. Change its `name` to correspond to the `appearanceName` that you used in your root entity (Step 3)
+Select an appearance and duplicate it
+
+5. Change its `name` to correspond to the `appearanceName` that you used in your root entity (Step 3)
 
 <figure><img src="../../.gitbook/assets/first_person_fixes_app.png" alt=""><figcaption></figcaption></figure>
 
 At this point, it can be done in a few ways, depending on some factors:
+
+
+
+</details>
+
+1. Complete the steps for [#hiding-fpp-in-the-.app](first-person-perspective-fixes.md#hiding-fpp-in-the-.app "mention")
+2. Keep reading
 
 #### Finding the right submesh
 
