@@ -21,9 +21,10 @@ You need a [Wolvenkit Project](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wo
 
 
 
-1. Select File -> New File -> TweakDB -> TweakXL File
+1. Select File -> New File -> TweakDB -> TweakXL File. \
+   This will create a file in your project's resources folder under `r6/tweaks`.
 2. Switch the project explorer to `Source` or `Resources` tab
-3. Rename `untitled.yaml` to something like `_atelier_items.yaml`&#x20;
+3. _Optional:_ Rename `untitled.yaml` to something like `_atelier_items.yaml`&#x20;
 4. Open it in a text editor, then put the following content:
 
 ```yaml
@@ -34,7 +35,7 @@ YourCustomAtelierStore.Inventory:
 ```
 
 5. Adjust the first line to give it a custom name (e.g. `YourModderNameAtelierStore.Inventory`)
-6. optional: pick a different base game item
+6. _Optional_: pick a different base game item
 
 This block is what makes your atelier store self-updating. You can add it to each of your mods, and add all items defined in that mod to the list, and they will show up in your store (and with your custom vendor).
 
@@ -49,7 +50,8 @@ This block is what makes your atelier store self-updating. You can add it to eac
  ["Items.my_item_1", "Items.my_item_2"],
 ```
 
-3. Move all these items into your .yaml file. Each entry must have its own line, like this:
+3. Move all these items into your .yaml file. Each entry must have its own line, like this:\
+   :warning: Watch the indent! :warning:
 
 ```yaml
 YourCustomAtelierStore.Inventory:
@@ -86,7 +88,8 @@ If you don't have an atelier store yet, go to [Your own Atelier Store](https://a
 
 We will now change this method to add the items from your list to the atelier store, and we will skip any items that do not exist. In the third line of your script directly before `event.AddStore(`, add the following:
 
-<pre class="language-swift"><code class="lang-swift"><strong>  // this reads the list you defined in your yaml files  
+<pre class="language-swift"><code class="lang-swift">protected cb func RegisterYOURNAMESStore(event: ref&#x3C;VirtualShopRegistration>) -> Bool {
+<strong>  // this reads the list you defined in your yaml files  
 </strong><strong>  let items: array&#x3C;String> = TweakDBInterface.GetStringArray(t"YourCustomAtelierStore.Inventory");
 </strong>  // this list goes into your store
   let itemStrings: array&#x3C;String>;
@@ -169,7 +172,9 @@ If you are using an [VendorsXL](https://www.nexusmods.com/cyberpunk2077/mods/196
 
 Bask in never having to update your atelier store (and vendor inventory) again, and take a moment to appreciate Buzzler, Ange(Berdragon)Vil and psiberx, who carried me through this script.
 
-#### Optional: Set quantity, quality and price per item
+## Step 5 (optional): Fine-tune it&#x20;
+
+#### Set quantity, quality and price per item
 
 The method above gives every item the same price and quality. If you want to set these values individually without editing your `.reds` file whenever you add an item, you can define them in your `.yaml` list instead.
 
