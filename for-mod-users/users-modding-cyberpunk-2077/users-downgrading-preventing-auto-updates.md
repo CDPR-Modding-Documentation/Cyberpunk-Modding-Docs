@@ -80,11 +80,11 @@ Sorry, choomba, you're fucked. No downgrading possible.
 
 ### Steam
 
-Since 2.2, Steam supports downgrading to certain versions, like 2.13.
+Since 2.2, Steam supports downgrading to certain versions, like 1.63 legacy and recent 2.xx versions.
 
 Right-click on the game in your Steam library and select Properties, then go into the 'Game Versions & Betas' section:
 
-<figure><img src="../../.gitbook/assets/Screenshot 2026-10-21 235056.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/2026.12.09-20.27.34.967_steamwebhelper.png" alt=""><figcaption></figcaption></figure>
 
 For downgrading to other versions, see the expandable box below.
 
@@ -97,6 +97,12 @@ Longer instructions can be found [in this MakeUseOf guide](https://www.makeuseof
 First [turn autoupdate off for Steam](users-downgrading-preventing-auto-updates.md#preventing-the-game-from-auto-updating) _**now**_ so that you don't forget to do it later. We'll wait.\
 \
 Here are the version-specific commands that you need to run. If you can't find your version on the list, check [here](https://steamdb.info/depot/1091501/history/) (Base Game) and [here](https://steamdb.info/depot/2138330/history/) (Phantom Liberty), and find the new Manifest ID tag.
+
+**Patch 2.5:**
+
+* Base Game: `download_depot 1091500 1091501 2461377369266892508`
+* Phantom Liberty: `download_depot 2138330 2138330 8416081049196797989`
+* REDmod: `download_depot 1091500 2060310 7872927946552005569`
 
 **Patch 2.31:**
 
