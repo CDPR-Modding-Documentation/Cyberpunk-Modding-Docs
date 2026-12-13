@@ -303,6 +303,10 @@ For **each** radio, open the **World Node** section and click the **generate** b
 
 <figure><img src="../../../.gitbook/assets/syncing radios - 09 - node ref.png" alt="SCREENSHOT: World Builder device properties panel showing the Node Ref field with a generated ref and the Persistent checkbox ticked"><figcaption><p><em>Every radio needs a Node Ref</em></p></figcaption></figure>
 
+{% hint style="warning" %}
+**Put the radio in its group before you generate its Node Ref.** The ref is built from the group's name, and moving the radio afterwards does not update it. If you do move one, generate the ref again and use the new one in your questphase.
+{% endhint %}
+
 **Leave Persistent unticked.** All it does is write the device's Instance Data into the `.psrep`, and these radios carry their settings in their `.ent` files instead, so there is nothing for it to write.
 
 {% hint style="warning" %}
