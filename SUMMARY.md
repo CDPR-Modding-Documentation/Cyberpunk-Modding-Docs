@@ -139,6 +139,7 @@
       * [CCXL: Eyebrows](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-character-creator-additions/ccxl-eyebrows.md)
       * [CCXL: Eye Textures](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-character-creator-additions/ccxl-eye-textures.md)
       * [CCXL: Eyelashes](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-character-creator-additions/ccxl-eyelashes.md)
+      * [CCXL: Piercings](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-character-creator-additions/ccxl-piercings.md)
     * [ArchiveXL: dynamic materials](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-dynamic-materials/README.md)
       * [Dynamic Materials: Multiple variables](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-dynamic-materials/dynamic-materials-multiple-variables.md)
   * [TweakXL](for-mod-creators-theory/core-mods-explained/tweakxl/README.md)
