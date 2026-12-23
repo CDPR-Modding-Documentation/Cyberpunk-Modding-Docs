@@ -209,7 +209,7 @@ base\environment\decoration\advertising\digital\textures\animated\textures
 ```
 
 {% hint style="success" %}
-It's recommended that you use free tools like [Ezgif.com](https://ezgif.com/gif-to-sprite) to make .gif and convert it into a sprite sheet for AdTexture
+It's recommended that you use free tools like [Ezgif.com](https://ezgif.com/gif-to-sprite) to make .gif and convert it into a sprite sheet for AdTexture. [SpriteSheet.dev](https://spritesheet.dev/gif-to-spritesheet) also converts a .gif into a sprite sheet in the browser: set the columns and rows yourself (e.g. 5 and 5 for 25 frames) and turn off "Merge identical frames" so repeated frames keep their own tile
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/adtexture_sprite_sheet_example.jpg" alt=""><figcaption><p>AdTexture as Sprite Sheet Example. This is the Trauma Team news in the game.</p></figcaption></figure>
