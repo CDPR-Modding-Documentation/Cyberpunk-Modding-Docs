@@ -23,10 +23,10 @@ Everything used here is a base game system. The sound system and speakers are th
 
 ### Requirements
 
-* [**World Builder**](https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/world-editing/object-spawner) **(**[**GitHub**](https://github.com/justarandomguyintheinternet/CP77_entSpawner/releases/latest)**|**[**Nexus**](https://www.nexusmods.com/cyberpunk2077/mods/20660)**) -** 2.0.0 or newer
-* [**ArchiveXL**](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/core-mods-explained/archivexl) **(**[**GitHub**](https://github.com/psiberx/cp2077-archive-xl/releases)**|**[**Nexus**](https://www.nexusmods.com/cyberpunk2077/mods/4198)**)**
-* [**TweakXL**](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/core-mods-explained/tweakxl) **(**[**GitHub**](https://github.com/psiberx/cp2077-codeware/releases)**|**[**Nexus**](https://www.nexusmods.com/cyberpunk2077/mods/7780)**)**
-* **WolvenKit (**[**GitHub**](https://github.com/WolvenKit/WolvenKit/releases)**|**[**Nexus**](https://www.nexusmods.com/cyberpunk2077/mods/2201)**)** - 8.14 or newer
+* [**World Builder**](https://wiki.redmodding.org/cyberpunk-2077-modding/modding-guides/world-editing/object-spawner) **(**<a href="https://github.com/justarandomguyintheinternet/CP77_entSpawner/releases/latest" target="_blank">**GitHub**</a>**|**<a href="https://www.nexusmods.com/cyberpunk2077/mods/20660" target="_blank">**Nexus**</a>**) -** 2.0.0 or newer
+* [**ArchiveXL**](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/core-mods-explained/archivexl) **(**<a href="https://github.com/psiberx/cp2077-archive-xl/releases" target="_blank">**GitHub**</a>**|**<a href="https://www.nexusmods.com/cyberpunk2077/mods/4198" target="_blank">**Nexus**</a>**)**
+* [**TweakXL**](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/core-mods-explained/tweakxl) **(**<a href="https://github.com/psiberx/cp2077-codeware/releases" target="_blank">**GitHub**</a>**|**<a href="https://www.nexusmods.com/cyberpunk2077/mods/7780" target="_blank">**Nexus**</a>**)**
+* **WolvenKit (**<a href="https://github.com/WolvenKit/WolvenKit/releases" target="_blank">**GitHub**</a>**|**<a href="https://www.nexusmods.com/cyberpunk2077/mods/2201" target="_blank">**Nexus**</a>**)** - 8.14 or newer
 * A [Wolvenkit Project](https://wiki.redmodding.org/wolvenkit/wolvenkit-app/usage/wolvenkit-projects)
 * Knowledge of adding world objects with World Builder and merging them via ArchiveXL
 
