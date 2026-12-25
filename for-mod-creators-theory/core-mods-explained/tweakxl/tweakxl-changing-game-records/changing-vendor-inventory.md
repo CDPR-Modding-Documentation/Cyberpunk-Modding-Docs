@@ -13,6 +13,10 @@ description: How to manipulate vendor inventories
 To find a list of all vendor IDs, check [cheat-sheet-vendor-ids.md](../../../references-lists-and-overviews/cheat-sheet-tweak-ids/cheat-sheet-vendor-ids.md "mention")
 {% endhint %}
 
+{% hint style="info" %}
+To add a new vendor instead, see [Custom Vendors (No Framework)](../../../../modding-guides/npcs/native-vendors.md).
+{% endhint %}
+
 ## How to do this:
 
 Your mod will be one or multiple `.yaml` files under `r6/tweaks`. If you want to release your mod on Nexus, we recommend using [WolvenKit Projects](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/usage/wolvenkit-projects "mention") and creating the files under the [WolvenKit Projects #Resources](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/usage/wolvenkit-projects#resources "mention") folder.

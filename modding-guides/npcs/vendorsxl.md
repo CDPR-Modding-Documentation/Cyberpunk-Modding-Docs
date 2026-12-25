@@ -14,6 +14,10 @@ coverY: 164.22553467271553
 Thank You to [mana vortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention"), [keanuWheeze](https://app.gitbook.com/u/WBUIHettvKP7ke8K6KFd7L9ZTtG2 "mention") & @r for helping with this page.
 {% endhint %}
 
+{% hint style="info" %}
+To make a vendor without a framework, see [Custom Vendors (No Framework)](native-vendors.md).
+{% endhint %}
+
 ## What is [VendorsXL](https://www.nexusmods.com/cyberpunk2077/mods/19679?tab=description)
 
 [VendorsXL](https://www.nexusmods.com/cyberpunk2077/mods/19679?tab=description) is a mod by [<mark style="color:yellow;">deceptious</mark>](https://www.nexusmods.com/cyberpunk2077/users/4035601). It lets you create your own vendors in night city by altering or creating vendor entities .

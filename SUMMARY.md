@@ -364,6 +364,7 @@
     * [AMM: Custom NPC appearances](modding-guides/npcs/amm-custom-npcs/amm-custom-npc-appearances.md)
   * [Character Creator additions](for-mod-creators-theory/core-mods-explained/archivexl/archivexl-character-creator-additions/README.md)
   * [VendorsXL: Custom Vendors](modding-guides/npcs/vendorsxl.md)
+  * [Custom Vendors (No Framework)](modding-guides/npcs/native-vendors.md)
 * [Animations](modding-guides/animations/README.md)
   * [Creating Animations - Poses for V & NPCs](modding-guides/animations/animations/README.md)
     * [Making your own custom Poses!](modding-guides/animations/animations/making-your-own-custom-poses/README.md)

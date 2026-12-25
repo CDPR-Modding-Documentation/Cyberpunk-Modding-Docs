@@ -35,3 +35,4 @@ Communities can not only be used for spawning an placing NPCs, but anything that
 
 * [Placing AISpot nodes](placing-aispot-nodes.md): These serve as markers for NPCs, defining a workspot to be used
 * [Creating Communities](creating-communities.md): Explains how to create a community, and make it's NPCs use AISpot's
+* [Custom Vendors (No Framework)](../../npcs/native-vendors.md): Uses an AISpot and a community to add a working shopkeeper

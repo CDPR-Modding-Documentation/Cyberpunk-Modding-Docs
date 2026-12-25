@@ -6,10 +6,14 @@ description: All vendor IDs
 
 ### Summary
 
-**Created:** Jan 28 2024 by [manavortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")\
+**Created:** Jan 28 2024 by [mana vortex](https://app.gitbook.com/u/NfZBoxGegfUqB33J9HXuCs6PVaC3 "mention")\
 **Update:** Jun 29 2024 by [FacelessV1](https://app.gitbook.com/u/wfJ91zYLSyd03GxsbY6ee98rAYm2 "mention")\
 **Latest update:** Feb 20 2025 by [Florence](https://app.gitbook.com/u/4gvVbWNknqVssW8cldGav2LGi4W2 "mention")\
 <mark style="color:green;">Current Version: 2.2</mark>
+
+{% hint style="info" %}
+To give your own vendor one of these shops' stock, see [Custom Vendors (No Framework)](../../../modding-guides/npcs/native-vendors.md).
+{% endhint %}
 
 ## City Center Vendors:
 
@@ -24,8 +28,8 @@ _<mark style="color:yellow;">(Downtown)</mark>_
 
 Vendors.cct\_dtn\_cloth\_01\
 Vendors.cct\_dtn\_cyber\_01\
-Vendors.cct\_dtn\_food\_01 \
-Vendors.cct\_dtn\_food\_02 \
+Vendors.cct\_dtn\_food\_01\
+Vendors.cct\_dtn\_food\_02\
 Vendors.cct\_dtn\_guns\_01\
 Vendors.cct\_dtn\_medic\_01\
 Vendors.cct\_dtn\_ripdoc\_01
@@ -56,7 +60,7 @@ Vendors.heywood\_del\_rey\_armorsmith\_01
 _<mark style="color:yellow;">(Wellsprings)</mark>_
 
 Vendors.hey\_spr\_clothingshop\_01\
-Vendors.hey\_spr\_foodshop\_01 \
+Vendors.hey\_spr\_foodshop\_01\
 Vendors.hey\_spr\_gunsmith\_01\
 Vendors.hey\_spr\_junkshop\_01\
 Vendors.hey\_spr\_medicstore\_01\
