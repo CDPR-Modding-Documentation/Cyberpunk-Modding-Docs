@@ -42,7 +42,9 @@ Open the settings menu and scroll down to `MANAGE GAMES`, then disable auto-upda
 
 ### Steam
 
-Unlike the competition, Steam will not give you any control about auto-updating. For that reason, you need to forbid it from writing to a specific file on disk, without which it will be literally unable to update. Here's how:
+Steam has no switch that turns updates off for good, but it can wait until you start the game: right-click Cyberpunk 2077 in your library, then go to `Properties` -> `Updates` and set `Automatic Updates` to `Wait until I launch the game` ([all update settings](https://steamvaults.org/blog/steam-automatic-update-schedule-control#auto-update)).
+
+The game will still update when you press Play. To stay on your version, you need to forbid Steam from writing to a specific file on disk. Here's how:
 
 1. Find the `steamapps` folder (:
    1. Right-click on Cyberpunk 2077 in your Steam Library and select **`Properties`**
@@ -120,7 +122,7 @@ Now, we do the thing:
 
 1. Open Steam
 2. Press `Win+R`
-3. Type `steam://open/console` to get into the steamdb console
+3. Type `steam://open/console` to get into the Steam console
 4. In the console, enter the command above for the Base Game to start the download (it'll be the entire 60 GB so be prepared)
 5. After the game finishes downloading, go to the installation location listed in the console, and copy either just the changed files (you can view the manifest for the new version) or the whole thing over your game directory to overwrite the new changes.
 6. If you have the Phantom Liberty DLC, you will need to repeat the steps 4 and 5 again for the Phantom Liberty code above
