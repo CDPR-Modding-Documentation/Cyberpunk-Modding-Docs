@@ -543,6 +543,7 @@
   * [Playing Sounds in-game: Basics](modding-guides/sound/playing-sounds-in-game-basics.md)
   * [Custom Sounds & Custom Emitters with Audioware](modding-guides/sound/custom-sounds-and-custom-emitters-with-audioware.md)
 * [Quests & Scenes](modding-guides/quest/README.md)
+  * [Journal Dump](modding-guides/quest/journal-dump.md)
   * [How to edit in-Game Messages](modding-guides/quest/how-to-edit-in-game-messages.md)
   * [Name & Ordinals - Sockets 101](modding-guides/quest/name-and-ordinals-sockets-101.md)
   * [Visualize Quest files](modding-guides/quest/visualize-quest-files.md)
