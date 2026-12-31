@@ -19,7 +19,7 @@ This page will run through the template tutorial for how to add new piercing opt
 ## Requirements
 
 * You have downloaded the [template project files](https://www.nexusmods.com/cyberpunk2077/mods/41558)
-* Wolvenkit Version:[ 9.1.0 Stable or newer](https://github.com/WolvenKit/WolvenKit/releases)&#x20;
+* Wolvenkit Version:[ 9.1.0 Stable or newer](https://github.com/WolvenKit/WolvenKit/releases)
   * If you're working on this project on game version 2.5+ you need version 10.0.0+
 * ArchiveXL Version [1.27.5 or newer](https://www.nexusmods.com/cyberpunk2077/mods/4198)
 * [Blender](https://www.blender.org/) & [Cyberpunk 2077 Blender add-on](https://github.com/WolvenKit/Cyberpunk-Blender-add-on)
@@ -117,9 +117,9 @@ If not, run file validation on the project and fix any issues with the paths tha
 
 Next we will export all the `.mesh` and `.morphtarget` files. Tick "Export Garment Support" off for both of the exports.
 
-Now's the time to make your custom piercings.&#x20;
+Now's the time to make your custom piercings.
 
-The provided template `.mesh` and `.morphtarget` files contain all the vanilla piercings from the game combined together. You can use the submeshes to reuse the existing piercing models.&#x20;
+The provided template `.mesh` and `.morphtarget` files contain all the vanilla piercings from the game combined together. You can use the submeshes to reuse the existing piercing models.
 
 * **Note:** some earrings are layered on top of each other.
 
@@ -127,7 +127,7 @@ The provided template `.mesh` and `.morphtarget` files contain all the vanilla p
 
 #### **I have piercings from a PRC framework mod**
 
-Great! You can completely skip the modelling part. This also applies if you have a ready Cyberpunk piercing model from elsewhere.&#x20;
+Great! You can completely skip the modelling part. This also applies if you have a ready Cyberpunk piercing model from elsewhere.
 
 All you need to do is:
 
@@ -148,9 +148,9 @@ All you need to do is:
 **Keep these in mind when making your piercings:**
 
 * Use the template morphtarget. Make all your edits **only** to the morphtarget file.
-* Import the face morphtarget, so you can see where you are placing your piercings on the face (and how they morph to different face shapes).&#x20;
+* Import the face morphtarget, so you can see where you are placing your piercings on the face (and how they morph to different face shapes).
   * These are provided in the `raw/Player Heads` folder of your project. You can import them directly to blender.
-* Import the template `.mesh` - this lets you access the materials to preview how the piercings will look and fix any possible issues with the [UVs](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/materials/uv-mapping-texturing-a-3d-object).&#x20;
+* Import the template `.mesh` - this lets you access the materials to preview how the piercings will look and fix any possible issues with the [UVs](https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-creators-theory/materials/uv-mapping-texturing-a-3d-object).
   * You can immediately delete the mesh files after import; you only need the material.
 * Changing the location of a piercing drastically (if re-using vanilla), requires you to fix the weights and face morphs (shape keys).
 * Create all your piercings as submeshes if you want to do more than 1 option. We will use chunkmasks to create different options.
@@ -163,7 +163,7 @@ Please note that you can only have 64 submeshes per mesh (count starts at 0).
 
 Now that we have our model, it's an excellent time to fix the vertex groups and weight painting. We will use a donor morphtarget for this.
 
-Reimport the `.morphtarget` from the template, it will be our donor. Since it contains all vanilla piercings and how they are weight painted, we don't really have to do anything regards to weight painting (unless your piercing is in a spot not covered by the vanilla piercings).&#x20;
+Reimport the `.morphtarget` from the template, it will be our donor. Since it contains all vanilla piercings and how they are weight painted, we don't really have to do anything regards to weight painting (unless your piercing is in a spot not covered by the vanilla piercings).
 
 * Select all the submeshes on the donor and press **CTRL + J** to combine them to one mesh.
 * To prepare your piercing submeshes, we need to remove all the vertex groups from them.
@@ -204,11 +204,11 @@ Now that we have cleaned out the old vertex groups, we will transfer the data fr
 
 <figure><img src="../../../../.gitbook/assets/transfer_mesh_data_settings.png" alt=""><figcaption></figcaption></figure>
 
-* Keep your submeshes selected and press N, then click on "CP77 Modding" tab and go to the Modeling tab. Click "Delete unused vertex groups".&#x20;
+* Keep your submeshes selected and press N, then click on "CP77 Modding" tab and go to the Modeling tab. Click "Delete unused vertex groups".
   * You should see a pop-up telling you a bunch of unused groups were deleted.
-* Let's make sure our piercing meshes are only affected by the maximum number of bones (8).&#x20;
+* Let's make sure our piercing meshes are only affected by the maximum number of bones (8).
   * Select all your submeshes
-  * Open the search (F3 by default) and type in "limit".&#x20;
+  * Open the search (F3 by default) and type in "limit".
   * Select "Limit Total Vertex Groups" and in the pop-up in the left bottom, set the value to 8.
 
 Great, that's it!
@@ -226,7 +226,7 @@ After you have completed the vertex group transfer, you will need to fix the sha
 
 <summary>Isn't there a faster way to make the shape keys match?</summary>
 
-Technically yes, there are add-ons to transfer shape keys. However most tools will just mess up the model since piercings are supposed to be static, not stretched. You then need to manually go over every submesh, reset each shape key to basis and then reposition it to the correct spot.&#x20;
+Technically yes, there are add-ons to transfer shape keys. However most tools will just mess up the model since piercings are supposed to be static, not stretched. You then need to manually go over every submesh, reset each shape key to basis and then reposition it to the correct spot.
 
 This adds a lot of extra work and time, when you could just manually do it right the first time.
 
@@ -257,7 +257,7 @@ After you are done with all your models, replace the template `.mesh` and `.morp
 Repeat for the other gender.
 
 {% hint style="info" %}
-If you also have support for a **custom head** like EKT, you will just make a new WolvenKit project with just the .morphtarget file from your mod, export it and export from Blender the custom head piercings over that. Import normally to WolvenKit.&#x20;
+If you also have support for a **custom head** like EKT, you will just make a new WolvenKit project with just the .morphtarget file from your mod, export it and export from Blender the custom head piercings over that. Import normally to WolvenKit.
 
 When packaging make sure your override mod will load above the main mod file following ASCII sorted file naming. Users will also require the main mod file.
 {% endhint %}
@@ -270,16 +270,12 @@ We'll need to fix the submesh count in the meshes if you added or removed any su
 * Click on "Clean up" in the top bar of the mesh file.
 * Select "Adjust submesh counts"
 
-
-
 <figure><img src="../../../../.gitbook/assets/cleanup-adjust-submesh-counts.png" alt=""><figcaption></figcaption></figure>
 
-* Save the file.&#x20;
+* Save the file.
 * Repeat for the other `.mesh` file.
 
 That's it!
-
-
 
 ***
 
@@ -343,16 +339,10 @@ Each number corresponds to a submesh, so 0 is `submesh_00_LOD_1`, 1 is `submesh_
 
 To hide a submesh, just untick the box. Do this for all the submeshes you do not want to be visible in your current option. To learn more about chunkmasks, see [#chunkmasks-partially-hiding-meshes](../../../files-and-what-they-do/file-formats/3d-objects-.mesh-files/submeshes-materials-and-chunks.md#chunkmasks-partially-hiding-meshes "mention")
 
-Repeat the **chunkMask** selection for each of the other color appearances in this file.
-
-<details>
-
-<summary>Quickly applying the chunkMask value to other color appearances</summary>
-
-Take note of the **chunkMask** hash value on the right (not the drop down). Copy this value to apply to the other appearances.
+Next, take note of the **chunkMask** hash value on the right (not the drop down). Copy this value to apply to the other appearances.
 
 * Close your `.app` without saving it
-* Convert it to `.json` like in Step 4
+* Convert it to `.json` like in [#step-4-the-.app-file](ccxl-piercings.md#step-4-the-.app-file "mention")
 * Find the first mention of **chunkMask** and select the number value (do not highlight the " surrounding it)
 
 <figure><img src="../../../../.gitbook/assets/chunkmask-in-text-editor.png" alt=""><figcaption><p>chunkMask value highlighted in Notepad++</p></figcaption></figure>
@@ -363,16 +353,14 @@ Take note of the **chunkMask** hash value on the right (not the drop down). Copy
 * Repeat for the other gender file.
 
 {% hint style="warning" %}
-You should see 32 occurances being replaced per file. If you get more than that, you're accidentally replacing other data!
+You should see 48 occurances being replaced per file. If you get more than that, you're accidentally replacing other data!
 
 In this case set **"Match whole word only"** on, and if required copy the entire `"chunkMask": "1234567890",` line to the find field and into the replace field put `"chunkMask": "yourmasknumberhere",`
 {% endhint %}
 
-</details>
-
 Remember to regenerate the **CRUID** for each appearance. You can do this quickly by selecting the appearances drop down in the `.app` and clicking at the top `Appearances -> Generate CRUIDs in selection`:
 
-<figure><img src="../../../../.gitbook/assets/appearances_dropdown.png" alt=""><figcaption><p>Did you know Wolvenkit has themes on 10.0+?  O.o</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/appearances_dropdown.png" alt=""><figcaption><p>Did you know Wolvenkit has themes on 10.0+? O.o</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/generate-cruids-in-all.png" alt=""><figcaption></figcaption></figure>
 
@@ -388,11 +376,11 @@ We will need to tell the game we want more than 1 definition.
 
 Open the `.inkcharcustomization` file and do the following:
 
-* Open the **headCustomizationOptions** drop down.&#x20;
+* Open the **headCustomizationOptions** drop down.
 * Select the first definition of **gameuiAppearanceInfo** and right click. Then select "Copy from Array/Buffer". Right click again and select "Paste into Array/Buffer".
   * Do this for as many times as you have`.app` files.
-* For each new **gameuiAppearanceInfo**:&#x20;
-  * Change the `name` value to be an unique name for the option. For example, `moddername_modname_snakebites`.&#x20;
+* For each new **gameuiAppearanceInfo**:
+  * Change the `name` value to be an unique name for the option. For example, `moddername_modname_snakebites`.
   * Change the `resource` value to be the corresponding `.app`. You can get the relative path by right clicking the `.app` file in your project Explorer and selecting "Copy relative path to game file". Paste this into the `resource` field.
 * Next, go to the **gameuiSwitcherInfo**. Open the **options** drop down.
   * Open the first option drop down. Add a suffix to the **localizedName** value, for example `UI-Customization-moddername_modname_snakebites` to make it distinct. Do **not** touch the `UI-Customization-` part.
@@ -483,7 +471,5 @@ You're done! Now you can install the mod and see if everything works. If somethi
 * Run file validation on the entire project in Wolvenkit
 * Check the ArchiveXL log for any errors pertaining to your mod
 * Check the inkcc file and compare it against the template file
-
-
 
 If your issue is not covered here, or you need help understanding the tutorial, ping (or DM) me `@.icxrus` on the [Cyberpunk 2077 Modding Server](https://discord.gg/redmodding) on Discord.
