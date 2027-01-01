@@ -68,6 +68,10 @@ Use e.g. this entity file if you want to use multiple appearances:
 base\gameplay\projectiles\knife\tanto_projectile.ent
 ```
 
+The appearance name in the projectile .app must be the same as in the regular .app (the one that is picked by the tag):
+
+<figure><img src="../../../../.gitbook/assets/weapon_projectile_appearance_name.png" alt=""><figcaption></figcaption></figure>
+
 #### [Mesh entity](https://github.com/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs/blob/main/for-mod-creators-theory/files-and-what-they-do/file-formats/entity-.ent-files#mesh-component-entity-simple-entity)
 
 Use e.g. this entity file if a single appearance is enough for you:

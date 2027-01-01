@@ -6,10 +6,10 @@ icon: person-rifle
 
 ## Summary <a href="#summary" id="summary"></a>
 
-**Created:** May 27 2025 by [Leyllara](https://app.gitbook.com/u/pUrntle8kvWDruBZPiGQmYoBdcJ3 "mention") \
+**Created:** May 27 2025 by [Leyllara](https://app.gitbook.com/u/pUrntle8kvWDruBZPiGQmYoBdcJ3 "mention")\
 **Last documented update:** May 29 2025 by [Leyllara](https://app.gitbook.com/u/pUrntle8kvWDruBZPiGQmYoBdcJ3 "mention")
 
-This is ~~supposedly meant to be~~ a comprehensive guide to how to create an entirely new weapon — independent of the game's own files. \
+This is ~~supposedly meant to be~~ a comprehensive guide to how to create an entirely new weapon — independent of the game's own files.\
 The approach guarantees full compatibility with whatever other modders do, as well as making it virtually time-proof.
 
 {% hint style="info" %}
@@ -33,14 +33,20 @@ To complete this guide, you need the following tools (and should know your way a
 
 {% include "../../../../.gitbook/includes/wkit-blender-plugin-current-version.md" %}
 
-## Step 1: Gathering the files
+## Step 1: Running the generator
+
+Check [.](./ "mention") on information on how to do this. We're basing our gun on the Ajax. The generator will do most of the work for you already.
+
+<details>
+
+<summary>Expand this to see the previous version</summary>
 
 I will base the tutorial weapon on an Ajax rifle, but you can use whatever you want. Our first step is...
 
 ### 1.1 Getting the control files
 
 1. Search for the weapon you want, then filter by `.app` and `.ent`.\
-   Example [search query](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/usage/wolvenkit-search-finding-files):  `ajax > .app|.ent`
+   Example [search query](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/usage/wolvenkit-search-finding-files): `ajax > .app|.ent`
 2. Add all `.app` files to your project
 3. Add all `.ent` files that correspond to an `.app` file (ignore the ones that don't match).
 
@@ -49,16 +55,16 @@ I will base the tutorial weapon on an Ajax rifle, but you can use whatever you w
 #### Explanation: What are these files?
 
 * The `.app` file with the shortest name is the base file for your entire weapon (we'll call this "the lonely app file" thorugh the rest of the guide)
-* The file ending in `_base1`  is your gun's **barrel**
+* The file ending in `_base1` is your gun's **barrel**
 * The file ending in `_mag_std` is the **loaded magazine**
 * The file ending in `_mag_stdr` is the **empty magazine**
 * The file ending in `_rcv1` is the **receiver**
 
-Not all weapons support all parts - sometimes they're integrated (as for the Ajax, the receiver is part of the barrel).&#x20;
+Not all weapons support all parts - sometimes they're integrated (as for the Ajax, the receiver is part of the barrel).
 
 ### 1.2 Getting the meshes
 
-With those files in hand, we'll use them to gather our meshes and prepare them for use.&#x20;
+With those files in hand, we'll use them to gather our meshes and prepare them for use.
 
 1. Open the `.app` file without any suffixess
 2. Expand `appearances` > `default` > `components`
@@ -70,13 +76,15 @@ With those files in hand, we'll use them to gather our meshes and prepare them f
 
 #### Explanation: What are these files?
 
-`.mesh` files contain your model's 3d data. As the `.app` and `.ent` files, they correspond to your weapon's parts.&#x20;
+`.mesh` files contain your model's 3d data. As the `.app` and `.ent` files, they correspond to your weapon's parts.
 
 Anything with `_decal` in its name will be projected on top of the rest of the gun. We'll ignore these for now.
 
+</details>
+
 ### 1.3 Adding the material files
 
-1. Open the following mesh files:&#x20;
+1. Open the following mesh files:
    1. base
    2. sight (`ironsights`)
    3. magazines (`mag_std` and `mag_stdr`)
@@ -96,6 +104,10 @@ In this section, you identified the files used to give the base game gun its loo
 
 ## Step 2: Preparing the files
 
+{% hint style="info" %}
+Most of the renaming steps for .app and .ent have become obsolete after the addition of the generator.
+{% endhint %}
+
 Now that we've got everything we need, time to prepare the files. First, rename all of your files with names of your own, being _**EXTRA SURE**_ to tick the "Update in project files?" box, so these get automatically renamed everywhere. If you don't, you're just gonna be doing it manually.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/named_files.png" alt=""><figcaption></figcaption></figure></div>
@@ -103,10 +115,10 @@ Now that we've got everything we need, time to prepare the files. First, rename 
 ### 2.1 Preparing the .app files
 
 1. Open the .app file and expand the `appearances` array
-2. Delete every appearance **except** for the default one (which should be pointing at your own files, since you checked the box when  moving)
+2. Delete every appearance **except** for the default one (which should be pointing at your own files, since you checked the box when moving)
 3. Give the remaining appearance a custom name
-4. Inside the appearance, rename the `visualTag`  to your own (this will be used to select the appearance name later)
-5. Inside the appearance's `components` array,  rename the `entSkinnedMeshComponent`s from the base weapon to your own
+4. Inside the appearance, rename the `visualTag` to your own (this will be used to select the appearance name later)
+5. Inside the appearance's `components` array, rename the `entSkinnedMeshComponent`s from the base weapon to your own
 6. Set the `baseEntity` field to your own weapon's `.ent` file. If it is not visible, switch [Editor Mode](https://app.gitbook.com/s/-MP_ozZVx2gRZUPXkd4r/wolvenkit-app/editor/file-editor/editor-difficulty-mode) to Advanced.
 
 This should be done for all .app files, except the lonely appfile, which will receive special treatment later on.
@@ -257,7 +269,7 @@ First, make sure you have all the files you want. Those are all the ones in this
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/files_all.png" alt=""><figcaption></figcaption></figure></div>
 
-Scan your project for broken references, and validate everything, checking the Log for anything that's wrong, and if that's the case, check which file it is, backtrack and fix it. Make sure all of your .mesh and .ent files preview the correct materials for everything.&#x20;
+Scan your project for broken references, and validate everything, checking the Log for anything that's wrong, and if that's the case, check which file it is, backtrack and fix it. Make sure all of your .mesh and .ent files preview the correct materials for everything.
 
 {% hint style="info" %}
 A common "error" on the Log is when two materials seem to be the same. It doesn't matter. Another one, which will probably affect your weapon, is when a mesh has no materials assigne, which will just make them render invisible.
@@ -605,53 +617,34 @@ Remember to make an icon and make your tweaks.
 
 That's likely a .yaml error. Check the [appropriate guide](./).
 
-
-
 * My weapon exists, but is invisible!
 
 Check your meshes, appearance and entity files for any wrong depots, visual tags, appearance names, materials, handles, and chunk materials, as per the [Preparing the files](standalone-weapon-appearance.md#preparing-the-files) section.
-
-
 
 * Only a part of my weapon is rendering!
 
 You're using the wrong appfile under your weapon appearance. You should be using [the lonely appfile](standalone-weapon-appearance.md#the-lonely-appfile).
 
-
-
 * My weapon is rendering Vanilla stuff instead of mine!
 
 Check the resolved dependencies on your files for any reference to a vanilla mesh (except proxy, placeholder and shadow meshes), and delete them. Your meshes should be there instead.
 
-
-
 * My decals aren't showing up, or aren't moving when the moving part they're in move!
-
-
 
 1. First, make sure that their normals are properly calculated in Blender, and that they're also properly Weight Painted. If you don't know what those things mean, you'll need to learn from a Blender tutorial first.
 2. Then, check your decal meshes in wolvenkit, and doublecheck that they are loading the proper materials. Then you check if they are properly referenced in the components array of your .app files, and if they are pulling from the right appearance name that's on your mesh.
 
-
-
-* How do I put those cool hexagon textures all over my weapon? There's no Material like it!\
-
+* How do I put those cool hexagon textures all over my weapon? There's no Material like it!\\
 
 Those are setup as microblends in the MLSetupBuilder. Check the appropriate [guide](../../../../for-mod-creators-theory/modding-tools/mlsetup-builder/).
-
-
 
 * Animations, shadows, visual effects and \*insert any other similar issue\* are missing, wrong, or generally fucked!
 
 You probably deleted more stuff than you had to. Apply the GETA (Gather Everything and Throw Away) method on the faulty files and redo them, it'll be easier than trying to fix what's missing.
 
-
-
 * You never told me to test stuff every step. How will I know what's wrong and where?
 
 That's the beauty of the XGH (X-treme Go Horse) method. You do everything in a single go. But the guide is discriminated step by step, so you can retrace your steps and check for any mistakes.
-
-
 
 * I'm trying to make my own weapon, but cannot understand where it's going wrong!
 

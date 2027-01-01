@@ -311,6 +311,7 @@
       * [Standalone Weapon Appearance](modding-guides/items-equipment/adding-new-items/weapons/standalone-weapon-appearance.md)
       * [Throwing weapons: projectiles](modding-guides/items-equipment/adding-new-items/weapons/throwing-weapons-projectiles.md)
       * [Weapons: Attachments and Scopes](modding-guides/items-equipment/adding-new-items/weapons/weapons-attachments-and-scopes.md)
+      * [\[Archived\] ItemAdditions: Weapons](modding-guides/items-equipment/adding-new-items/weapons/weapons.md)
     * [Porting 3d objects to Cyberpunk](for-mod-creators-theory/3d-modelling/porting-3d-objects-to-cyberpunk/README.md)
   * [Custompathing assets](modding-guides/items-equipment/custompathing-assets.md)
   * [Transferring Dangle Bones](modding-guides/items-equipment/transferring-dangle-bones.md)

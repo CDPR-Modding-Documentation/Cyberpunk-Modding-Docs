@@ -31,6 +31,10 @@ Before beginning, ensure you have the following software installed and properly 
 
 If you are stuck, refer to the [#troubleshooting-check-this-when-youre-stuck](new-iconic-weapon-step-by-step.md#troubleshooting-check-this-when-youre-stuck "mention") at the end of the page.
 
+## Where's the shortcut?
+
+As of 2027, Wolvenkit includes a generator (see [.](./ "mention")). However, this guide will explain to you how the tweak structure hangs together.
+
 ## Getting Started
 
 Each Iconic weapon is a variant of a base weapon, with an hidden (from the player) mod.\
